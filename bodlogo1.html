@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Бодлого 1</title>
+    <style>
+        body { background: rgb(215, 74, 128); }
+        a { margin-right: 10px; }
+    </style>
+</head>
+<body>
+    <h2>1. Бүхэл тоо 12-той тэнцүү эсэх</h2>
+   
+    <br><br>
+
+     <input type="number" id="too1">
+    <button onclick="shalgah()">Шалгах</button>
+    <p id="hariu1"></p>
+    <ul>
+    <li><a href="bodlogo1.html">bodlogo1</a></li>
+    <li><a href="bodlogo2.html">bodlogo2</a></li>
+    <li><a href="bodlogo3.html">bodlogo3</a></li>
+    </ul>
+
+    <script>
+        function shalgah() {
+            var n = document.getElementById("too1").value;
+            if (n == 12) {
+                document.getElementById("hariu1").innerText = "12-той тэнцүү";
+            } else {
+                document.getElementById("hariu1").innerText = "Тэнцүү биш";
+            }
+        }
+    </script>
+</body>
+</html>

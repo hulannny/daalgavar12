@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Бодлого 3</title>
+    <style>
+        body { background: rgb(214, 62, 136); }
+        a { margin-right: 10px; }
+    </style>
+</head>
+<body>
+    <h2>3. 5-ийн цифрүүдийн нийлбэр</h2>
+    <br><br>
+
+     <input type="number" id="tooK">
+    <button onclick="bodoh()">Бодох</button>
+    <p id="hariu3"></p>
+    <li><a href="bodlogo1.html">bodlogo1</a></li>
+    <li><a href="bodlogo2.html">bodlogo2</a></li>
+    <li><a href="bodlogo3.html">bodlogo3</a></li>
+
+    <script>
+        function bodoh() {
+            var k = document.getElementById("tooK").value;
+            var s = 0;
+            for (var i = 0; i < k.length; i++) {
+                if (k[i] == "5") {
+                    s = s + 5;
+                }
+            }
+            document.getElementById("hariu3").innerText = "Нийлбэр: " + s;
+        }
+    </script>
+</body>
+</html>
